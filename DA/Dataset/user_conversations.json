@@ -1,0 +1,39 @@
+{
+    "conversations": [
+      {
+        "user_id": "user_12345",
+        "dialog": [
+          {
+            "timestamp": "2024-10-20 14:03:21",
+            "user_input": "I’ve been feeling really tired and dizzy.",
+            "bot_response": "How long have you been feeling this way?"
+          },
+          {
+            "timestamp": "2024-10-20 14:04:12",
+            "user_input": "For about a week.",
+            "bot_response": "Do you have any other symptoms?"
+          },
+          {
+            "timestamp": "2024-10-20 14:05:00",
+            "user_input": "I also have headaches and trouble sleeping.",
+            "bot_response": "Based on your symptoms, you might be experiencing fatigue and dehydration. I recommend drinking more water and seeing a doctor if it persists."
+          }
+        ]
+      },
+      {
+        "user_id": "user_67890",
+        "dialog": [
+          {
+            "timestamp": "2024-10-21 09:45:10",
+            "user_input": "I have a sore throat and a cough.",
+            "bot_response": "How long have you had these symptoms?"
+          },
+          {
+            "timestamp": "2024-10-21 09:46:00",
+            "user_input": "It started a few days ago.",
+            "bot_response": "You may have a common cold. Rest and drink fluids. If symptoms get worse, see a healthcare provider."
+          }
+        ]
+      }
+    ]
+  }  

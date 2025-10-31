@@ -1,0 +1,24 @@
+{
+    "conditions": [
+      {
+        "condition": "flu",
+        "symptoms": ["fever", "cough", "sore throat", "runny nose", "fatigue"]
+      },
+      {
+        "condition": "cold",
+        "symptoms": ["sneezing", "stuffy nose", "sore throat", "mild cough"]
+      },
+      {
+        "condition": "migraine",
+        "symptoms": ["headache", "nausea", "vomiting", "sensitivity to light", "sensitivity to sound"]
+      },
+      {
+        "condition": "covid-19",
+        "symptoms": ["fever", "cough", "shortness of breath", "fatigue", "loss of taste", "loss of smell"]
+      },
+      {
+        "condition": "allergies",
+        "symptoms": ["sneezing", "itchy eyes", "runny nose", "watery eyes", "rash"]
+      }
+    ]
+  }  

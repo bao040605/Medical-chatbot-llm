@@ -1,0 +1,79 @@
+{
+    "intents": [
+      {
+        "intent": "greeting",
+        "examples": [
+          "hello",
+          "hi",
+          "hey",
+          "good morning",
+          "good afternoon"
+        ],
+        "responses": [
+          "Hello! How can I assist you today?",
+          "Hi there! How can I help?",
+          "Hey! What can I do for you?"
+        ]
+      },
+      {
+        "intent": "symptom_description",
+        "examples": [
+          "I have a headache",
+          "I've been feeling dizzy",
+          "I feel very tired",
+          "I have a sore throat",
+          "I’ve been coughing for days"
+        ],
+        "responses": [
+          "How long have you been feeling this way?",
+          "Do you have any other symptoms?",
+          "Can you describe your symptoms more?"
+        ]
+      },
+      {
+        "intent": "diagnosis_request",
+        "examples": [
+          "What do you think I have?",
+          "Do you think it's serious?",
+          "Can you tell me what’s wrong?",
+          "Do I need to see a doctor?",
+          "Should I be worried about this?"
+        ],
+        "responses": [
+          "Based on what you’ve told me, let me analyze that.",
+          "I’ll help you analyze the symptoms.",
+          "I'll provide an analysis based on your symptoms.",
+          "Let me check what it could be."
+        ]
+      },
+      {
+        "intent": "goodbye",
+        "examples": [
+          "thank you",
+          "goodbye",
+          "bye",
+          "see you later",
+          "talk to you later"
+        ],
+        "responses": [
+          "Goodbye! Feel free to reach out anytime.",
+          "Take care! I'm here if you need more help.",
+          "Bye! Hope you feel better soon."
+        ]
+      },
+      {
+        "intent": "additional_help",
+        "examples": [
+          "I need more help",
+          "I'm still confused",
+          "Can you explain more?",
+          "I'm not sure what to do next"
+        ],
+        "responses": [
+          "I recommend consulting a healthcare professional for further advice.",
+          "I suggest you visit a doctor for more detailed analysis.",
+          "It would be best to contact a healthcare provider for more help."
+        ]
+      }
+    ]
+  }
